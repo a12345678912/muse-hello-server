@@ -6,7 +6,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def hello():
-    return 'Hello from Zhang\'s first free server! Managed with Muse.'
+    return "Hello from the first free server of Zhang. Managed with Muse."
 
 @app.route('/health')
 def health():
